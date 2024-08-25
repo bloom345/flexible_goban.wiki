@@ -1,8 +1,8 @@
 ## 変数
 
-`@amount_of_stones` 盤上の石の数← `@positions.size` ではダメ？
-`@positions` 現在石が存在するノードの集合
-`@ko_potential` 
+* `@amount_of_stones` 盤上の石の数← `@positions.size` ではダメ？
+* `@positions` 現在石が存在するノードの集合
+* `@ko_potential` 
 
 
 ## メソッド
